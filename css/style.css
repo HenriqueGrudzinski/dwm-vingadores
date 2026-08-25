@@ -47,6 +47,7 @@ nav>ul>li{
 
 h1{
     color: whitesmoke;
+    text-shadow: 2px 2px 2px black;
 }
 
 .banner{
@@ -57,6 +58,21 @@ h1{
     padding-top: 220px;
 }
 
+figure{
+    width: 390px;
+    margin: 10px auto;
+}
 
+figure img{
+    width: 100%;
+}
 
+footer{
+    background-color: #222;
+    padding: 30px;
+}
 
+footer p{
+    color: #999;
+    
+}
